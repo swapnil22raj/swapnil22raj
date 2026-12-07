@@ -79,7 +79,7 @@ Power BI     ██████████░░░░░░░░░░  Begin
 
 **LinkedIn:** [Swapnil Raj](https://www.linkedin.com/in/swapnil-raj2210)
 
-**GitHub:** [swapnilraj](https://github.com/swapnilraj)
+**GitHub:** [swapnilraj](https://github.com/swapnil22raj)
 
 ---
 
