@@ -57,7 +57,7 @@ An Excel-based business analysis project focused on understanding sales performa
 ```text
 Excel        ████████████████████░  Advanced Beginner
 SQL          ███████████████░░░░░  Intermediate
-Python       ██████████░░░░░░░░░░  Beginner
+Python       ███████████████░░░░░  Intermediate
 Power BI     ██████████░░░░░░░░░░  Beginner
 ```
 
